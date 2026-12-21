@@ -20,6 +20,7 @@ One of my responsibilities was deploying the [request and complaint management b
 
 ## Selected projects
 
+- [Linux server health check](https://github.com/ramaznkra/linux-server-health-check) — A Bash script that checks filesystem usage and the state of a systemd service. Nine isolated tests cover warning thresholds, service failures and invalid inputs.
 - [QR menu and café operations](https://github.com/ramaznkra/human-qr) — A Laravel application for managing orders from a customer's QR menu through to payment, with separate workflows for waiters and cashiers.
 - [Online exam system](https://github.com/ramaznkra/Online-exam) — I worked with [@yusufgcoskun](https://github.com/yusufgcoskun) on this PHP and MySQL application. My contributions included the dashboard, question management, student records and exam activity logs.
 - [Turkish speech recognition](https://github.com/ramaznkra/SpeechtoText) — I built a React prototype during my R&D work that transcribes Turkish speech and opens municipal service pages by voice command.
