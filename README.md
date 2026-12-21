@@ -3,7 +3,9 @@
 **Computer Engineer · Linux System Administrator**  
 Mersin, Türkiye · [Connect on LinkedIn](https://www.linkedin.com/in/ramazan-kara-ab8859203/)
 
-I have two years of experience managing Ubuntu servers and deploying web applications. At AI Factory, I migrated a municipal WordPress site from AWS to Ubuntu servers and deployed Node.js and PHP applications.
+I have two years of experience administering Ubuntu servers and deploying web applications. At AI Factory, I migrated a municipal WordPress site from AWS to Ubuntu and deployed Node.js and PHP applications.
+
+One of my responsibilities was deploying the [request and complaint management backend](https://github.com/yusufgcoskun/request-complaint-Backend) on Linux servers for multiple municipalities.
 
 ## Systems and tools
 
@@ -19,7 +21,8 @@ I have two years of experience managing Ubuntu servers and deploying web applica
 ## Selected projects
 
 - [QR menu and café operations](https://github.com/ramaznkra/human-qr) — A Laravel application for managing orders from a customer's QR menu through to payment, with separate workflows for waiters and cashiers.
-- [Online exam system](https://github.com/ramaznkra/Online-exam) — A web application I built in PHP for online exams.
+- [Online exam system](https://github.com/ramaznkra/Online-exam) — I worked with [@yusufgcoskun](https://github.com/yusufgcoskun) on this PHP and MySQL application. My contributions included the dashboard, question management, student records and exam activity logs.
+- [Turkish speech recognition](https://github.com/ramaznkra/SpeechtoText) — I built a React prototype during my R&D work that transcribes Turkish speech and opens municipal service pages by voice command.
 
 ## Research
 
